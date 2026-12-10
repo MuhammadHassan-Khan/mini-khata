@@ -30,6 +30,6 @@ Rules: R1–R7 from spec.md. One task at a time, then stop for review.
   In `ui.js` only: save `getData()` under key `mini_khata` after every accepted change; on load, read it and pass it to `createKhata(savedData)`.
   **Check:** Refresh the browser — customers, transactions and balances are still correct.
 
-- [ ] **Task 8: Final verification (R1–R7).**
+- [x] **Task 8: Final verification (R1–R7).** ✅ Done — T1–T8 all pass; grep shows localStorage/document only in ui.js (logic.js has zero page/storage code); no `type="module"` anywhere; git confirms test-tool.js, tests.html, tests.js never modified; browser checks: refresh keeps data, refusals show clear messages and change nothing, Ahmed Rs. 1,000 / Sara Rs. 200 separate balances after reload, 0 console errors.
   Run `tests.html` and the manual checks from plan.md §5. Confirm `logic.js` has no page/localStorage code and no given test file was edited.
   **Check:** All 8 automated tests pass; refresh, error-message and separate-balance checks all work.
