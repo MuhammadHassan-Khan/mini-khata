@@ -14,7 +14,7 @@ Rules: R1–R7 from spec.md. One task at a time, then stop for review.
   Record payments against the phone. Refuse amounts that are not whole rupees > 0 and payments bigger than the balance. Refusal changes nothing.
   **Check:** T2 and T7 pass; balance unchanged after a refused payment.
 
-- [ ] **Task 4: Implement `getData` and separate balances (R3, R7).**
+- [x] **Task 4: Implement `getData` and separate balances (R3, R7).** ✅ Done — getData() matches plan.md §2 exactly ({name,phone,limit} / {phone,type,amount,date}); JSON round-trip through createKhata(savedData) restores balance 1000; empty start returns empty arrays; T1–T8 all green.
   `getData()` returns `{ customers, transactions }` keyed by phone (shape in plan.md §2), and `createKhata(savedData)` restores it.
   **Check:** T8 passes (two customers, separate balances); all T1–T8 pass together.
 
