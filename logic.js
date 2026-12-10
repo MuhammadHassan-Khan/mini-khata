@@ -48,8 +48,22 @@ function createKhata(savedData) {
     return { ok: true };
   }
 
-  // Stubs — the real version comes in Task 3.
-  function addPayment() { return refused("Receiving a payment is not implemented yet."); }
+  // R2, R5, R6: whole rupees above 0, never more than the balance.
+  // A refusal changes nothing.
+  function addPayment(phone, amount, date) {
+    const p = (typeof phone === "string") ? phone.trim() : "";
+    const customer = data.customers.find(c => c.phone === p);
+    if (!customer) return refused("No customer has this phone number.");
+    if (!Number.isInteger(amount) || amount <= 0) {
+      return refused("Payment amount must be a whole number of rupees above 0.");
+    }
+    if (amount > getBalance(p)) {
+      return refused("A payment cannot be more than the balance of Rs. " + getBalance(p) + ".");
+    }
+
+    data.transactions.push({ phone: p, type: "payment", amount: amount, date: date });
+    return { ok: true };
+  }
 
   // R3: balance = all udhaar minus all payments, separately for each phone.
   function getBalance(phone) {

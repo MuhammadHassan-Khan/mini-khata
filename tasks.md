@@ -10,7 +10,7 @@ Rules: R1–R7 from spec.md. One task at a time, then stop for review.
   Record udhaar transactions against the phone. `getBalance(phone)` = total udhaar − total payments for that phone only. Refuse amounts that are not whole rupees > 0 and udhaar that would push the balance above the limit (exactly at limit allowed). Refusal changes nothing.
   **Check:** T1, T4, T5, T6 pass; balance stays 0 after a refused amount.
 
-- [ ] **Task 3: Implement `addPayment` (R2, R5, R6).**
+- [x] **Task 3: Implement `addPayment` (R2, R5, R6).** ✅ Done — T2 and T7 pass for real now; all T1–T8 green.
   Record payments against the phone. Refuse amounts that are not whole rupees > 0 and payments bigger than the balance. Refusal changes nothing.
   **Check:** T2 and T7 pass; balance unchanged after a refused payment.
 
