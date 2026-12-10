@@ -26,7 +26,7 @@ Rules: R1–R7 from spec.md. One task at a time, then stop for review.
   Buttons call the `createKhata` functions, render every customer with name, phone, limit and balance, and show a clear success/error message from the `{ ok }` result.
   **Check:** On the page, a valid customer appears in the list; a duplicate phone shows an error and adds nothing.
 
-- [ ] **Task 7: Add localStorage persistence (R7).**
+- [x] **Task 7: Add localStorage persistence (R7).** ✅ Done — storage key `mini_khata` written only in ui.js; fresh load shows "No customers yet."; after reload the list restores as "Ahmed / Rs. 1,000 owed"; stored JSON matches plan.md §2 shape; refused payment changed nothing in storage.
   In `ui.js` only: save `getData()` under key `mini_khata` after every accepted change; on load, read it and pass it to `createKhata(savedData)`.
   **Check:** Refresh the browser — customers, transactions and balances are still correct.
 

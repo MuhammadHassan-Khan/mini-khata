@@ -3,7 +3,23 @@
 // localStorage comes in Task 7.
 
 (function () {
-  const khata = createKhata();
+  // R7: restore saved data on page load. localStorage lives only in ui.js.
+  const STORAGE_KEY = "mini_khata";
+
+  function loadData() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      return raw ? JSON.parse(raw) : undefined;
+    } catch (e) {
+      return undefined; // corrupt or unreadable data: start fresh instead of crashing
+    }
+  }
+
+  const khata = createKhata(loadData());
+
+  function saveData() {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(khata.getData()));
+  }
 
   const messageBox = document.getElementById("message");
   const list = document.getElementById("customer-list");
@@ -44,8 +60,10 @@
   }
 
   // Every handler: call logic, show its message, redraw, clear inputs on success.
+  // R7: save only after an accepted change; a refusal saves nothing (R6).
   function after(result, okText, fields) {
     if (result.ok) {
+      saveData();
       showMessage(okText, "success");
       fields.forEach(f => { f.value = ""; });
     } else {
