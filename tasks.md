@@ -22,7 +22,7 @@ Rules: R1–R7 from spec.md. One task at a time, then stop for review.
   Forms for add customer, add udhaar, receive payment; a customer list area; a message area. Load `style.css`, `logic.js`, `ui.js` with normal script tags.
   **Check:** Page opens in a browser with all forms visible; no console errors.
 
-- [ ] **Task 6: Wire up `ui.js` — buttons, list, messages (R3, R6).**
+- [x] **Task 6: Wire up `ui.js` — buttons, list, messages (R3, R6).** ✅ Done — valid customer appears in the list ("Customer added."); duplicate phone shows "Another customer already uses this phone number." and adds nothing; udhaar 1,500 → Rs. 1,500 owed; payment 500 → Rs. 1,000 owed; payment 99,999 refused with balance unchanged; 0 console errors.
   Buttons call the `createKhata` functions, render every customer with name, phone, limit and balance, and show a clear success/error message from the `{ ok }` result.
   **Check:** On the page, a valid customer appears in the list; a duplicate phone shows an error and adds nothing.
 
