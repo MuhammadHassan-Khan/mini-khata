@@ -1,0 +1,81 @@
+/* style.css — layout and message styles for Mini Khata */
+
+* { box-sizing: border-box; }
+
+body {
+  font: 16px/1.5 Arial, sans-serif;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 16px 14px 48px;
+  background: #f6f7f9;
+  color: #1c2430;
+}
+
+h1 { margin-bottom: 0; }
+.tagline { margin-top: 4px; color: #5b6675; }
+
+.card {
+  background: #fff;
+  border: 1px solid #e2e6ec;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin: 14px 0;
+}
+
+h2 { margin: 0 0 10px; font-size: 18px; }
+
+label { display: block; margin-top: 8px; font-size: 14px; color: #445061; }
+
+input {
+  width: 100%;
+  padding: 7px 9px;
+  margin-top: 3px;
+  font: inherit;
+  border: 1px solid #c9d1db;
+  border-radius: 5px;
+}
+
+input:focus { outline: 2px solid #2f6fed; outline-offset: 1px; }
+
+button {
+  margin-top: 12px;
+  padding: 8px 16px;
+  font: inherit;
+  font-weight: bold;
+  color: #fff;
+  background: #2f6fed;
+  border: 0;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover { background: #2459c4; }
+
+/* R6: clear success / error feedback */
+.message {
+  padding: 9px 12px;
+  border-radius: 5px;
+  margin: 10px 0;
+}
+
+.message.error { background: #fbe0dc; border: 1px solid #f0b3ab; }
+.message.success { background: #dff3e6; border: 1px solid #a8ddbe; }
+
+.customer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.customer:last-child { border-bottom: 0; }
+.customer .who { font-weight: bold; }
+.customer .phone { color: #5b6675; font-size: 14px; }
+.customer .balance { font-weight: bold; }
+.customer .limit { color: #5b6675; font-size: 14px; }
+.customer .owing { color: #c0392b; }
+.customer .clear { color: #1e8e5a; }
+
+.empty { color: #5b6675; }

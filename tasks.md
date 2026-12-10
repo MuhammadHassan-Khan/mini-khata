@@ -18,7 +18,7 @@ Rules: R1–R7 from spec.md. One task at a time, then stop for review.
   `getData()` returns `{ customers, transactions }` keyed by phone (shape in plan.md §2), and `createKhata(savedData)` restores it.
   **Check:** T8 passes (two customers, separate balances); all T1–T8 pass together.
 
-- [ ] **Task 5: Build the page structure (`index.html`, `style.css`).**
+- [x] **Task 5: Build the page structure (`index.html`, `style.css`).** ✅ Done — all three forms, message area and customer list render; `style.css`, `logic.js`, `ui.js` load with normal script tags; browser console shows 0 errors (ui.js created as an empty placeholder for Task 6).
   Forms for add customer, add udhaar, receive payment; a customer list area; a message area. Load `style.css`, `logic.js`, `ui.js` with normal script tags.
   **Check:** Page opens in a browser with all forms visible; no console errors.
 
